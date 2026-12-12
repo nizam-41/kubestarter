@@ -33,7 +33,7 @@ Learn Kubernetes concepts in a 12 hour tutorial by TrainWithShubham [here](https
 
 ### Configuration & Secrets Management
 7. **ConfigMaps** - [MySQL Example](./examples/mysql/configMap.yml) - Non-confidential configuration data
-8. **Secrets** - [MySQL Example](./examples/mysql/secrets.yml) - Sensitive information like passwords
+8. **Secrets** - [MySQL Secret setup instructions](./examples/mysql/secrets.yml)
 
 ### Storage & Persistence
 9. **Persistent Volumes (PV)** - [Examples](./PersistentVolumes/) - Cluster-wide storage resources
@@ -95,3 +95,8 @@ Learn Kubernetes concepts in a 12 hour tutorial by TrainWithShubham [here](https
 3. [Redit Clone with Ingress](https://github.com/LondheShubham153/reddit-clone-k8s-ingress)
 4. [AWS EKS Best Practices](https://github.com/LondheShubham153/aws-eks-devops-best-practices)
 5. [For More Challenges, Check Out These Ideas](./examples/More_K8s_Practice_Ideas.md)
+
+
+### MySQL Secret setup
+
+Create the `mysql` namespace if it does not already exist. Follow the local-file command in [the MySQL Secret instructions](./examples/mysql/secrets.yml) before applying the workload manifests. Apply the workload files individually and skip `examples/mysql/secrets.yml`, which contains instructions only.
